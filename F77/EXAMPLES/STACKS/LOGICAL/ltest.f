@@ -11,10 +11,10 @@ C FUNCTIONS:NONE
 C * ********************************************************************
 C LABELS:10000,19999
 C *********************************************************************
-C CONSTANTS:NONE
+C CONSTANTS:
+C N1:ELEMENTS IN LSTACK1
 C **********************************************************************
 C VARIABLES:
-C N1:ELEMENTS IN LSTACK1
 C LSTACK1(N1):LOGICAL STACK (100 ELEMENTS)
 C ILTOP1:TOP OF LSTACK1
 C X:VALUE TO PUSH ONTO STACK
