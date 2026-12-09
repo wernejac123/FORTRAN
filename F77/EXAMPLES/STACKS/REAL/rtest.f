@@ -11,10 +11,10 @@ C FUNCTIONS:NONE
 C * ********************************************************************
 C LABELS:10000,19999
 C *********************************************************************
-C CONSTANTS:NONE
+C CONSTANTS:
+C N1:ELEMENTS IN STACK RSTACK1
 C **********************************************************************
 C VARIABLES:
-C N1:ELEMENTS IN STACK RSTACK1
 C RSTACK1(IN1):REAL STACK (100 ELEMENTS)
 C IRTOP1:TOP OF RSTACK1
 C X:VALUE TO PUSH ONTO STACK
