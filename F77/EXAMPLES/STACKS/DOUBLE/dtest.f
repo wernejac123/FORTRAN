@@ -11,10 +11,10 @@ C FUNCTIONS:NONE
 C * ********************************************************************
 C LABELS:10000,19999
 C *********************************************************************
-C CONSTANTS:NONE
+C CONSTANTS:
+C N1:ELEMENTS IN STACK DSTACK1
 C **********************************************************************
 C VARIABLES:
-C N1:ELEMENTS IN STACK DSTACK1
 C DSTACK1(IN1):DOUBLEPRECISION STACK (100 ELEMENTS)
 C IDTOP1:TOP OF DSTACK1
 C X:VALUE TO PUSH ONTO STACK
