@@ -19,7 +19,7 @@ C **********************************************************************
        RETURN
       ENDIF
 
-      STACK(ITOP)=0
+      STACK(ITOP)=0.0D0
       ITOP=ITOP-1
 
       RETURN
