@@ -4,11 +4,11 @@ REM run c:\devel\watcomf\owsetenv.bat first
 REM to set environment for watcomf 1.9
 
 REM compile object files
-wcc REAL/rpush.f
-wcc REAL/rpop.f
-wcc REAL/prstack.f
-wcc area.f
+wfc REAL/rpush.f
+wfc REAL/rpop.f
+wfc REAL/prstack.f
+wfc area.f
 
 REM link object files together into a executable.
-wcl *.obj
+wfl *.obj
 echo Done
