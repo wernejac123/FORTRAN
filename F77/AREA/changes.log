@@ -13,5 +13,4 @@
 -modified REAL/rpop.f added X variable to store items popped off stack (temporarily)
 -added temp variable to main program (Same as X in rpop)
 -remmove workflow.txt
--removed compile.bat do it manually in FreeDOS
 -deleted old files not pertainent to the current version.
