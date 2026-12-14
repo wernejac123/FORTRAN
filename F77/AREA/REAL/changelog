@@ -7,3 +7,4 @@
 12/13/26
 -added X variable to store items popped off stack
 -X is a new paramater to rpop() in rpop.f
+this version of the pop subroutine is differnent than the one i have on my github
