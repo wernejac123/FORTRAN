@@ -4,3 +4,6 @@
 -in PROGRAM change to N1
 -change subroutine name to PRSTACK()
 -change test.sh to compile.sh
+12/13/26
+-added X variable to store items popped off stack
+-X is a new paramater to rpop() in rpop.f
