@@ -1,5 +1,15 @@
+(date uploaded to github)
 -uses implicit typing
 -uses REAL instead of DOUBLEPRECISION
 -calculates area and circumference of square,rectangle,triangle,or circle
 -uses address sanitizer in compile.sh
 -added compile.bat
+
+12/13/26
+-remove Hollerith Constants
+-added REAL stack (from my github)
+-modified menu for stack options
+-seperate comments on variables shapes and stack
+-modified REAL/rpop.f added X variable to store items popped off stack (temporarily)
+-added temp variable to main program (Same as X in rpop)
+-remmove workflow.txt
