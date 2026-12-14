@@ -1,2 +1,0 @@
-I left the debugging print of the stack in the code. This should probably be left in 
-but the comments should be changed so that it isn't degging. print staement should not print that its a debugging test.
