@@ -1,5 +1,6 @@
-FFLAGS="-std=legacy -g -Werror -Wextra -Wconversion -fsanitize=address"
+FFLAGS="-std=legacy -g -Wall -Werror -Wextra -Wconversion -fsanitize=address"
 
-for F in *.f; do gfortran $FFLAGS -c $F; done
-gfortran $FFLAGS *.o -o rtest
-rm *.o
+gfortran $FFLAGS -c REAL/*.f
+gfortran $FFLAGS -c area.f
+gfortran $FFLAGS *.o -o area2
+echo done
