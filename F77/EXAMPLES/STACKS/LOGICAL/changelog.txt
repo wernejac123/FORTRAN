@@ -3,6 +3,6 @@
 12/17/26
 -add changelog.txt
 -modify lpop.f
-   -add LX to store values popped off stack
+   -add LX parameter to store values popped off stack
    -print value poped off stack
 -add LTEMP to PROGRAM LTEST
