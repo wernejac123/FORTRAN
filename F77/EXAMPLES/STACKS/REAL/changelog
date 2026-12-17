@@ -9,5 +9,5 @@
 -modified rpop
   change 0 to 0.0
   added rx value to store value popped off stack
-  prints whats poped (unless empty)
+  prints whats popped (unless empty)
 -added RTEMP main PROGRAM RTEST
