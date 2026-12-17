@@ -1,0 +1,8 @@
+(missing changes before 12/17/26. use github commits to determine changes)
+
+12/17/26
+-add changelog.txt
+-modify lpop.f
+   -add LX to store values popped off stack
+   -print value poped off stack
+-add LTEMP to PROGRAM LTEST
