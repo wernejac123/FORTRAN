@@ -3,3 +3,9 @@
 -read in for menu instead of IMENU1
 -change PR_ISTACK() to PRISTACK()
 -change test.sh to compile.sh (left address sanitizer in binary)
+
+12/17
+-modified IPOP: 
+  added IX PARAMETER TO STORE VALUE POPPED
+  prints value popped in subroutine (unless its empty)
+-added ITEMP to PROGRAM ITEST
