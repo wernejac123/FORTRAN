@@ -1,0 +1,9 @@
+(missing changes from before 12/17/26. use github commits to determine 
+changes)
+
+12/17/26
+-create changelog.txt
+-modify cpop.f
+   -add CX parameter for storing values popped off stack
+   -prints value popped
+-add CTEMP to PROGRAM CTEST
