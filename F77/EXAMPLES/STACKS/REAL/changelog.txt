@@ -11,3 +11,4 @@
   added rx value to store value popped off stack
   prints whats popped (unless empty)
 -added RTEMP main PROGRAM RTEST
+-give changelog an extention (*.txt)
