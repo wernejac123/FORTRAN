@@ -1,0 +1,9 @@
+(missing changes before 12/17/26. use github commits to determine changes)
+
+12/17/26
+-create changelog file
+-modified dpop()
+   -add DX parameter to store value popped off stack
+   -add format
+   -print value popped off
+-add dtemp in PROGRAM DTEST
