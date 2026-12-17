@@ -4,3 +4,10 @@
 -in PROGRAM change to N1
 -change subroutine name to PRSTACK()
 -change test.sh to compile.sh
+
+12/17/26
+-modified rpop
+  change 0 to 0.0
+  added rx value to store value pooped off stack
+  prints whats poped (unless empty)
+-added RTEMP main PROGRAM RTEST
