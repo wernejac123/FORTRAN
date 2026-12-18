@@ -9,7 +9,7 @@ C **********************************************************************
 C VARIABLES:
 C STACK:DOUBLEPRECISION STACK
 C ITOP:TOP OF STACK
-C X:REAL VALUE TO PUSH
+C X:DOUBLEPRECISION VALUE TO PUSH
 C **********************************************************************
       SUBROUTINE DPUSH(STACK,N,ITOP,X)
       DOUBLEPRECISION STACK(*)
