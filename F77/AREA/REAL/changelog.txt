@@ -1,0 +1,14 @@
+11/15/26
+-remove buffer
+-change menu input to IN
+-in PROGRAM change to N1
+-change subroutine name to PRSTACK()
+-change test.sh to compile.sh
+
+12/17/26
+-modified rpop
+  change 0 to 0.0
+  added rx value to store value popped off stack
+  prints whats popped (unless empty)
+-added RTEMP main PROGRAM RTEST
+-give changelog an extention (*.txt)
