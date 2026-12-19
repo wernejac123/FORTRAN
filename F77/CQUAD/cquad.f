@@ -1,34 +1,24 @@
+C **********************************************************************
 C PROGRAM TO CALCULATE X VALUES OF QUADRATIC EQUATION
+C **********************************************************************
+C SUBROUTINES:
+C SUBROUTINE CDQ(A,B,C):CALCULATE QUADRATIC FORMULA
+C **********************************************************************
+C VARIABLES:
+C A,B,C:COEFFICIENTS IN Y=AX**2+BX+C
+C XNEG,XPOS:QUADRATIC FORMULA GIVES 2 ANSWERS
 
-C SUBROUTINE TO CALCULATE XNEG,XPOS of QUADRATIC EQUATION
-C ALLOWS COMPLEX ANSWERS (DOUBLEPRECISION COMPLEX)
-      SUBROUTINE CDQ(A,B,C)
-      IMPLICIT NONE
-      DOUBLEPRECISION A,B,C
-      DOUBLE COMPLEX XNEG,XPOS
-      COMMON/X/ XNEG,XPOS
-
-      XNEG=(DCMPLX(-B)-CDSQRT(DCMPLX(B**2-4.0*A*C)))/DCMPLX(2.0*A)
-      XPOS=(DCMPLX(-B)+CDSQRT(DCMPLX(B**2-4.0*A*C)))/DCMPLX(2.0*A)
-
-      RETURN
-      END
-C END OF CDQ
-
-C MAIN PART OF PROGRAM
       PROGRAM CQUAD
-      IMPLICIT NONE
-      DOUBLEPRECISION A,B,C
-      DOUBLE COMPLEX XNEG, XPOS
-      COMMON/X/ XNEG,XPOS
+      COMPLEX XNEG,XPOS
+      COMMON /X/ XNEG,XPOS
 
 C GET A,B,C
       WRITE(*,*) 'A,B,C:'
       READ(*,*) A,B,C
 
       CALL CDQ(A,B,C)
-      WRITE(*,*) 'XNEG=',XNEG
-      WRITE(*,*) 'XPOS=',XPOS
+      WRITE(*,*)'XNEG=',XNEG
+      WRITE(*,*)'XPOS=',XPOS
       STOP
       END
-C END OF MAIN PART OF PROGRAM
+C **********************************************************************
