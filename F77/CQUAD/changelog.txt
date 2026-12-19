@@ -1,0 +1,4 @@
+12/18/26
+-used COMPLEX instead of DOUBLE COMPLEX which is not standard FORTRAN 77.
+-used implicit typing 
+-seperate units into seperate files (created cdq.f)
