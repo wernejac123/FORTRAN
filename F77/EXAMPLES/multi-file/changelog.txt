@@ -1,0 +1,6 @@
+-change to implicit typing
+-modified comments to make it more readable
+-modified compile.sh
+   -compile each unit as a .o file
+   -then compile to binary
+   -added address sanitizer and other flags to help catch buggy code
