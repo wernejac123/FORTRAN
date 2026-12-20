@@ -1,0 +1,5 @@
+12/20/26
+-use implicit typing
+-renamed function
+-seperate units into their own files
+-wrote compile.sh
