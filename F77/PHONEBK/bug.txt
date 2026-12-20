@@ -1,0 +1,4 @@
+-In FreeDOS the first name doesn't get sorted so it only sorts the last name.
+(shows HOMER,BART,LISA all with lastname SIMPSON)
+-Buffer doesn't show the file sorted; only gets sorted when writing changes 
+to the file.
