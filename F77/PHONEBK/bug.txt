@@ -2,3 +2,4 @@
 (shows HOMER,BART,LISA all with lastname SIMPSON)
 -Buffer doesn't show the file sorted; only gets sorted when writing changes 
 to the file.
+-Haven't decided if I care enough to fix; these aren't terrible bugs
