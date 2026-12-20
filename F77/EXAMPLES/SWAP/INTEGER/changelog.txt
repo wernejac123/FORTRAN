@@ -1,0 +1,9 @@
+12/20/26
+-rename from SUB.F to swap.f
+-switchg back to implicit typing
+-modified:get M,N form user instead of hardcoded values
+-seperate units into their own file
+-swap gets its own directory
+-add compile.sh
+-add address sanitizer to compile.sh
+
