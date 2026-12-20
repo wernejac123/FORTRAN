@@ -1,5 +1,5 @@
 C **********************************************************************
-C F77 PROGRAM TEST SWAP OF INTEGERS 
+C F77 PROGRAM TEST SWAP OF 2 REAL VARIABLES 
       PROGRAM RTEST
       WRITE(*,*)'RM,RN:'
       READ(*,*)RM,RN
