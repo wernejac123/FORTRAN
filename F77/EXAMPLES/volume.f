@@ -1,0 +1,14 @@
+C PROGRAM CALCULATES VOLUME OF A CUBE (V=LWH)
+C REWRITE THIS LIKE MY AREA PROGRAM WITH A STACK
+      PROGRAM VOLUME
+
+      IMPLICIT NONE
+      DOUBLE PRECISION L, W, H, V
+
+      WRITE(*,*) 'ENTER L, W, H'
+      READ(*,*) L, W, H
+      V = L * W * H
+      WRITE(*,*) 'VOL=', V
+
+      STOP
+      END
