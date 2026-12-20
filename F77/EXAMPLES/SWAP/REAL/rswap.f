@@ -1,5 +1,5 @@
 C **********************************************************************
-C F77 SUBROUTINE SWAP 2 INTEGERS
+C F77 SUBROUTINE SWAP 2 REAL VARIABLES
 C **********************************************************************
 C VARIABLES:
 C (ALL REAL)
