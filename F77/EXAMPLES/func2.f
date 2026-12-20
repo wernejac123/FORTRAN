@@ -21,7 +21,6 @@ C SUB FUNCTION
       END
             
       PROGRAM CALLEX
-
       IMPLICIT NONE
 
       INTEGER X, Y, SM, SB
