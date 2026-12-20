@@ -1,4 +1,4 @@
-# Fortran-77
+
 Fortran 77 programs I wrote as I was learning new things in Fortran, so they are mainly for learning purposes and may contain errors.
 
 -To compile in FreeDOS use watcomf (after running C:\DEVEL\WATCOMF\OWSETENV.BAT).
