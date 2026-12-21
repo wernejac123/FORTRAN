@@ -2,3 +2,4 @@
   -use implicit typing
    -seperate units in their own files
    -wrote compile.sh and compile.bat
+   -added constructor like subroutine oinit() : initializes "objects"
